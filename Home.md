@@ -11,3 +11,9 @@
 [Hello World program](http://www.thehelloworldprogram.com/es/python-es/por-que-python-deberia-ser-el-primer-lenguaje-de-programacion-que-aprendas/)
 
 
+## Python en Universidades
+
+> Había hecho mis pinitos con Basic pero servidor aprendió a programar realmente en Pascal en el primer curso de la carrera de Informática. Luego, en segundo, llegaron C y C++. Como yo, muchos otros miles de informáticos y desarrolladores formados a finales de los 90s y principios de este (decepcionante) siglo. No hace mucho tiempo pero parece el pleistoceno. Hoy Pascal es poco menos que una lengua muerta y en Estados Unidos Python es ya el lenguaje más utilizado en las principales universidades para enseñar a programar.
+
+[Genbeta](https://www.genbetadev.com/formacion/python-es-ya-el-lenguaje-de-introduccion-mas-popular-en-las-universidades-norteamericanas)
+
